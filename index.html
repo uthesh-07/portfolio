@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="window">
+        <div class="titlebar">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="title">portfolio — Your Name</span>
+        </div>
+
+        <nav class="tabs">
+            <a href="#home">home.js</a>
+            <a href="#about">about.md</a>
+            <a href="#skills">skills.json</a>
+            <a href="#projects">projects/</a>
+            <a href="#contact">contact.sh</a>
+        </nav>
+
+        <main>
+            <section id="home" class="hero">
+                <pre class="code" aria-label="Introduction"><span class="k">const</span> <span class="v">me</span> = {
+  <span class="p">name</span>: <span class="s">"Your Name"</span>,
+  <span class="p">role</span>: <span class="s">"Student | Beginner Developer"</span>,
+  <span class="p">learning</span>: [<span class="s">"web"</span>, <span class="s">"C++"</span>, <span class="s">"Python"</span>],
+  <span class="p">available</span>: <span class="k">true</span><span class="cursor"></span>
+};</pre>
+                <div class="hero-side">
+                    <img src="images/circle.png" alt="Profile photo" class="profile-img">
+                    <p>
+                        I'm a student who enjoys learning new technologies
+                        and building creative things.
+                    </p>
+                    <a href="#contact" class="btn">Contact me</a>
+                </div>
+            </section>
+
+            <section id="about">
+                <h2>About me</h2>
+                <p>
+                    I'm a college student with an interest in programming and
+                    web development. I learn by building, solving problems and
+                    trying new ideas. My goal is to become a skilled developer
+                    and create useful applications.
+                </p>
+            </section>
+
+            <section id="skills">
+                <h2>Skills</h2>
+                <ul class="skill-list">
+                    <li><img src="images/hy.png" alt="">HTML</li>
+                    <li><img src="images/css.jpg" alt="">CSS</li>
+                    <li><img src="images/c++.png" alt="">C++</li>
+                    <li><img src="images/Python-programming-code-coding-transparent-PNG-image-jpg.webp" alt="">Python</li>
+                    <li><img src="images/prob.jpg" alt="">Problem solving</li>
+                </ul>
+            </section>
+
+            <section id="projects">
+                <h2>Projects</h2>
+                <div class="project-list">
+                    <article class="project">
+                        <img src="images/portfolio-text-360.png" alt="Personal Portfolio preview">
+                        <h3>Personal Portfolio</h3>
+                        <p>A simple website made with HTML and CSS to introduce myself and show my skills and projects.</p>
+                    </article>
+                    <article class="project">
+                        <img src="images/student-management-text-360.png" alt="Student Management System preview">
+                        <h3>Student Management System</h3>
+                        <p>A basic program for managing student information, made to practise programming concepts.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="contact">
+                <h2>Contact</h2>
+                <ul class="contact-list">
+                    <li><a href="mailto:you@example.com"><img src="images/email.png" alt="" height="22">Email me</a></li>
+                    <li><a href="https://in.linkedin.com/" target="_blank" rel="noopener"><img src="images/linkedin.png" alt="" height="22">Connect on LinkedIn</a></li>
+                    <li><a href="https://github.com/yourusername" target="_blank" rel="noopener"><img src="images/icons8-github-50.png" alt="" height="22">View my GitHub</a></li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2026 Your Name. Built with HTML and CSS.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
